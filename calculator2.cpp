@@ -11,6 +11,7 @@ int main()
               << "Exponential(e)\tLogarithm(0)\tLogarithm e (E)\n"
               << "Sine(S)\tCosine(C)\tTangent(T)\n"
               << "\n\n";
+    std::cout<<"enter the operation\n" ;
     char ch;
     int num1, num2,ans;
     std::cin >> ch;
@@ -101,19 +102,19 @@ int main()
         std::cout<<"Answer is : "<<ans ;
         break;
     case 'S':
-        std::cout << "enter the number";
+        std::cout << "enter the Angle in degree ";
         std::cin >> num1;
         ans = sin(num1) ;
         std::cout<<"Answer is : "<<ans ;
         break;
     case 'C':
-        std::cout << "enter the number";
+        std::cout << "enter the Angle in degree ";
         std::cin >> num1;
         ans = cos(num1) ;
         std::cout<<"Answer is : "<<ans ;
         break;
     case 'T':
-        std::cout << "enter the number";
+        std::cout << "enter the Angle in degree ";
         std::cin >> num1;
         ans = tan(num1);
         std::cout<<"Answer is : "<<ans ;
