@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include<iostream>
 int main ()
 {
     float num1,num2,Ans;
@@ -11,19 +12,19 @@ int main ()
     scanf("%f",&num2);
 
     switch(oper){
-        case '+' : 
+        case '+' : std::cout<<"enter number 1 :";
         Ans = num1 + num2 ;
         break;
-        case '*' : 
+        case '*' :
         Ans = num1 * num2 ;
         break;
-        case '/' : 
+        case '/' :
         if (num2 == 0)
             printf("ERROR");
         else
         Ans = num1 / num2 ;
         break;
-        case '-' : 
+        case '-' :
         Ans = num1 - num2 ;
         break;
         default :
